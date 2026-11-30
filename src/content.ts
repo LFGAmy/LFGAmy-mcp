@@ -52,6 +52,7 @@ export const SKILL_MD = `# Amy Mayernik, developer marketer who builds
 - Built and led event teams of 5 to 10 plus agencies and vendors.
 - Set the global event strategy and budget at Eigen Labs, with one intake for every event request, required retros, and cost and results reported to leadership.
 - Ran developer ecosystem events and conference programs with Product, DevRel and Sales, including guest targeting and post-event follow-up.
+- Reported event-sourced pipeline in Salesforce and partnered with sales on post-event follow-up.
 - Ran events for 5+ concurrent fintech clients, including Robinhood, PayPal (PYUSD) and Crypto.com.
 - Tier 1 conference sponsorships, owned customer events and conferences, engineering leader dinners and roundtables, and success metrics and ROI reporting.
 - Tools: HubSpot, Salesforce, Marketo, Notion, Figma, Google Workspace, Claude Code, AI agents, and budget and attribution models in Excel and Google Sheets.
