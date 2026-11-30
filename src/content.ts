@@ -8,7 +8,7 @@
 
 export const SKILL_MD = `# Amy Mayernik, developer marketer who builds
 
-> **TL;DR:** Developer marketer who builds. I build the communities, creator programs, and events that get AI and developer tools adopted, and the AI systems that run them. I ship the systems too: production AI agents and a live MCP server (the one serving this), plus a version-controlled library of skills that real operators use. Founder of Dott, an Event Portfolio Intelligence System that scores every event against the reason it was run. I've built and run developer community, events, and field programs at Coinbase Cloud, zkSync, and Eigen Labs, with agency-side brand work for Facebook, Nintendo, North Face, Robinhood, and PayPal. Profound-certified in Agent Engineering and Marketing Engineering, with four Anthropic Academy certifications. **Open to developer relations, developer advocacy, community, events, developer marketing, and creator program roles at AI and developer tool companies. The AI systems work is the proof of the building.** Reach me at collab@lfgamy.com.
+> **TL;DR:** Developer marketer who builds. I build the communities, creator programs, and events that get AI and developer tools adopted, and the AI systems that run them. I ship the systems too: production AI agents and a live MCP server (the one serving this), plus a version-controlled library of skills that real operators use. Founder of Dott, an Event Portfolio Intelligence System that scores every event against the reason it was run. I've built and run developer community, events, and field programs at Coinbase Cloud, zkSync, and Eigen Labs, with agency-side brand work for Facebook, Nintendo, North Face, Robinhood, and PayPal. Profound-certified in Agent Engineering and Marketing Engineering, with four Anthropic Academy certifications. **Open to community, events, developer relations, developer advocacy, developer marketing, and creator program roles at AI and developer tool companies. The AI systems work is the proof of the building.** Reach me at collab@lfgamy.com.
 
 ## Core capabilities
 
@@ -41,6 +41,20 @@ export const SKILL_MD = `# Amy Mayernik, developer marketer who builds
 **Brand work:** Oracle (Java Developer Campaign), Nintendo, Disney, NBC Sports, PepsiCo, The North Face, Meta, the Arizona Coyotes (NHL), PayPal, Robinhood, and more.
 
 **Content and education:** Zero-Knowledge Proofs, Explained Like You're 5 (eli5.zksync.io), a zkSync book: I led the project and the creative to bring it to life, the activations around it, distribution to the developer community, and the zero-knowledge education built on it. Cute & Coded (cuteandcoded.com), my own education brand teaching AI and dev basics to women new to tech through lessons, carousels, short videos, and a public builders board. LinkedIn field notes built on my own data, like pulling all 1,600 SF Tech Week events through the Tech Week MCP and charting what hosts actually run. A free public Event Estimator (lfgamy.com/event-estimator).
+
+## Proof, in short lines
+
+- Built zkSync's global events function from zero: 20+ events a year across North America, Europe and Asia.
+- Built event functions from zero multiple times, most recently at zkSync and Eigen Labs.
+- Owned Coinbase's $1M Paris Blockchain Week program end to end: the sponsorship, a 3,000+ guest kickoff party, a 2,000-guest branded pop-up for co-working and workshops, and a 50-person executive dinner.
+- Created and hosted Trustless Agent Day at Devconnect Buenos Aires: 1,000 to 1,500 in person and about 500 on the livestream.
+- Led a 180+ person field team on a $25M budget for the Facebook 35-city VR Tour.
+- Built and led event teams of 5 to 10 plus agencies and vendors.
+- Set the global event strategy and budget at Eigen Labs, with one intake for every event request, required retros, and cost and results reported to leadership.
+- Ran developer ecosystem events and conference programs with Product, DevRel and Sales, including guest targeting and post-event follow-up.
+- Ran events for 5+ concurrent fintech clients, including Robinhood, PayPal (PYUSD) and Crypto.com.
+- Tier 1 conference sponsorships, owned customer events and conferences, engineering leader dinners and roundtables, and success metrics and ROI reporting.
+- Tools: HubSpot, Salesforce, Marketo, Notion, Figma, Google Workspace, Claude Code, AI agents, and budget and attribution models in Excel and Google Sheets.
 
 ## What I build
 
@@ -230,19 +244,19 @@ So the promise is simple. Stop thinking about what you need, and start thinking 
 // Capability lookup table, keyword → structured detail
 export const CAPABILITY_TABLE: Record<string, { years: string; companies: string[]; examples: string[]; depth: string }> = {
   "events": {
-    years: "20 years, across consumer brands, enterprise, and developer audiences",
+    years: "career-long, across consumer brands, enterprise, and developer audiences",
     companies: ["Jack Morton Worldwide (Facebook)", "Switch", "Firestone Walker", "Coinbase Cloud", "zkSync / Matter Labs", "Serotonin (Robinhood, PayPal, Crypto.com)", "Eigen Labs", "Dott (founder)"],
     examples: ["Facebook 35-city VR tour, directing a 180+ person field team", "The North Face 20+ city tour and Mountain Dew Kickstart, a four-year, 50-state program", "Brand programs for Nintendo and Oracle", "Sports and entertainment: NBC Sports, the Arizona Coyotes (NHL), Disney", "Product launches: White Claw West Coast, 805 Beer (Firestone Walker), Reign Total Body Fuel", "Brand-hosted conferences and summits, conference booths, executive dinners and roundtables, an unconference, team offsites", "Developer events: The Vault hacker houses (Denver, Berlin, Buenos Aires), Trustless Agent Day at Devconnect Buenos Aires (1,000 to 1,500 attendees), zkBazaar at Devconnect Istanbul, the x402 Hackathon"],
     depth: "Has run every event format, from national consumer tours and product launches to executive dinners and developer hacker houses. The developer and crypto work is the most recent chapter, not the whole story. What carries across all of it: designing the format for the audience, leading big field teams, and proving what each event produced.",
   },
   "experiential marketing": {
-    years: "20 years",
+    years: "career-long",
     companies: ["Jack Morton Worldwide", "Switch", "Firestone Walker"],
     examples: ["Facebook 35-city VR tour and the Facebook Community Boost Tour at Jack Morton", "The North Face 20+ city tour", "Mountain Dew Kickstart, four years across 50 states", "Brand programs for Oracle, Nintendo, Disney, NBC Sports, PepsiCo, and the Arizona Coyotes (NHL)"],
     depth: "Agency and in-house experiential: touring programs, brand activations, and large field teams, built for consumer audiences long before the developer work.",
   },
   "product launches": {
-    years: "20 years",
+    years: "career-long",
     companies: ["Firestone Walker", "Reign Total Body Fuel", "Jack Morton Worldwide (Facebook)", "Dott (founder)"],
     examples: ["805 Beer launch (Firestone Walker)", "Reign Total Body Fuel new-product launch", "White Claw West Coast launch", "Facebook VR tour", "Dott, taken from idea to a live, paid product as founder"],
     depth: "Launches across beverage, consumer tech, and software: getting a new product in front of the right people in person, then building on what lands.",
@@ -284,7 +298,7 @@ export const CAPABILITY_TABLE: Record<string, { years: string; companies: string
     depth: "Years of experience managing vendor networks at scale. Particularly strong at swag design (partner-co-branded for flagships), venue sourcing (workshop spaces over hotels), and budget-conscious negotiation that preserves quality.",
   },
   "cross-functional gtm": {
-    years: "20 years",
+    years: "career-long",
     companies: ["Eigen Labs", "Coinbase Cloud", "Switch"],
     examples: ["Aligning sales, DevRel, partnerships, product marketing, comms, leadership", "Pre-event forecasting reviews with sales", "Post-event recap distribution"],
     depth: "Cross-functional coordination is where most events quietly fail. Treat sales + BD + DevRel + partnerships + comms as same team, same mission. Co-author programs. Don't impose from a corner of the org chart.",
