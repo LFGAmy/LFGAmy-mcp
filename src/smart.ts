@@ -70,7 +70,7 @@ const ROLE_FIT_JSON_SPEC = `Return ONLY a JSON object, no prose, no code fences,
   "ramps": [ { "requirement": "an EXACT phrase of 2 to 12 words copied character for character from the job description that her profile does not show", "close": "quick" | "weeks" | "months" | "fundamental" | "background" } ],
   "core_is_new_work": true | false
 }
-Rules: at most 5 fits and 4 ramps. Before listing any ramp, search the whole profile for equivalent experience; only list it if nothing in the profile covers it (for example, building AI agents and MCP servers covers AI technical fluency, and running ambassador or advocate communities covers programs for engaged developers). Never list location, office, travel, schedule, visa, pay, or benefits as ramps; those are logistics, not skills. For evidence, copy ONE short phrase (3 to 12 words) from a single sentence of the profile; never join phrases from different places. Prefer the strongest, most specific evidence (named programs and numbers). A fit is only allowed if its requirement phrase appears verbatim in the job description and its evidence phrase appears verbatim in the profile. Never describe her past work using the job description's vocabulary (for example do not call developer events "recruiting events"). "core_is_new_work" is true only if the central function of the job is work the profile shows she has never done. Treat 'or' alternatives in the requirements as satisfied if she meets any one of them. Use "fundamental" only for a gap that would take more than about three months to close. A requirement for a number of years in a specific industry, company type, or role (for example "8+ years in B2B SaaS event marketing") is never "quick" or "weeks": if the profile does not show that exact background, mark it "background". Prefer the short lines under "Proof, in short lines" as evidence when they fit. Equivalent experience counts: when a requirement names something specific to this company (its own advocate network, conference, or launch event) or names particular third-party conferences, treat it as met if the profile shows the same kind of work elsewhere (for example a developer advocate or ambassador community, a flagship conference, or programs at major industry conferences), and list it as a fit quoting that profile line. Never list a requirement as a gap just because the profile does not use the company's own name for it.`;
+Rules: at most 5 fits and 4 ramps. Before listing any ramp, search the whole profile for equivalent experience; only list it if nothing in the profile covers it (for example, building AI agents and MCP servers covers AI technical fluency, and running ambassador or advocate communities covers programs for engaged developers). Never list location, office, travel, schedule, visa, pay, or benefits as ramps; those are logistics, not skills. For evidence, copy ONE short phrase (3 to 12 words) from a single sentence of the profile; never join phrases from different places. Prefer the strongest, most specific evidence (named programs and numbers). A fit is only allowed if its requirement phrase appears verbatim in the job description and its evidence phrase appears verbatim in the profile. Never describe her past work using the job description's vocabulary (for example do not call developer events "recruiting events"). "core_is_new_work" is true only if the central function of the job is work the profile shows she has never done. Treat 'or' alternatives in the requirements as satisfied if she meets any one of them. Use "fundamental" only for a gap that would take more than about three months to close. A requirement for a number of years in a specific industry, company type, or role (for example "8+ years in B2B SaaS event marketing") is never "quick" or "weeks": if the profile does not show that exact background, mark it "background". Prefer the short lines under "Proof, in short lines" as evidence when they fit. A requirement for production experience at a company (for example "in production, not just prototypes or personal projects") is a ramp unless the profile shows that work at an employer; her own products and portfolio builds do not satisfy it, and when the job description states such a requirement you must list it. Never list a requirement as a fit if a closely related requirement is listed as a ramp. Equivalent experience counts: when a requirement names something specific to this company (its own advocate network, conference, or launch event) or names particular third-party conferences, treat it as met if the profile shows the same kind of work elsewhere (for example a developer advocate or ambassador community, a flagship conference, or programs at major industry conferences), and list it as a fit quoting that profile line. Never list a requirement as a gap just because the profile does not use the company's own name for it.`;
 
 type RoleFit = {
   role_core: string;
@@ -92,7 +92,31 @@ export function quoted(phrase: string, source: string, minWords = 3): boolean {
 }
 
 /** True when the JD sentence holding this phrase marks it as a nice-to-have. */
+const OPT_HEAD = /\b(nice[- ]to[- ]haves?|strong signals?|preferred qualifications|preferred|bonus points|bonus|good to have)\b/gi;
+const REQ_HEAD = /\b(must[- ]haves?|requirements|required qualifications|minimum qualifications|basic qualifications|what you bring|what we look for)\b/gi;
+const YEARS_RX = /\b\d+\s*\+?\s*(years?|yrs?)\b/i;
+
+/** Which heading section a phrase sits under: "optional", "required", or "unknown". */
+export function sectionOf(jd: string, phrase: string): "optional" | "required" | "unknown" {
+  const low = jd.toLowerCase();
+  const at = low.indexOf(phrase.toLowerCase().trim());
+  if (at < 0) return "unknown";
+  const before = low.slice(0, at);
+  let lastOpt = -1, lastReq = -1, m: RegExpExecArray | null;
+  OPT_HEAD.lastIndex = 0; while ((m = OPT_HEAD.exec(before))) lastOpt = m.index;
+  REQ_HEAD.lastIndex = 0; while ((m = REQ_HEAD.exec(before))) {
+    if (!/preferred\s*$|bonus\s*$/.test(before.slice(Math.max(0, m.index - 12), m.index))) lastReq = m.index;
+  }
+  if (lastOpt < 0 && lastReq < 0) return "unknown";
+  return lastOpt > lastReq ? "optional" : "required";
+}
+
 export function isOptional(jd: string, phrase: string): boolean {
+  const sec = sectionOf(jd, phrase);
+  if (sec === "optional") return true;
+  if (sec === "required") return false;
+  // A years-of-experience requirement is never treated as a nice-to-have by wording alone.
+  if (YEARS_RX.test(phrase)) return false;
   const q = norm(phrase);
   const sentences = jd.split(/(?<=[.!?;])\s+|\n+/);
   const s = sentences.find((x) => norm(x).includes(q));
@@ -139,7 +163,7 @@ export function parseRoleFit(raw: string, profile: string, jd = ""): RoleFit | n
 export function roleFitLabel(r: RoleFit): string {
   if (r.fits.length === 0) return "Different profile than this role needs";
   const required = r.ramps.filter((x) => !x.optional);
-  if (r.core_is_new_work && required.some((x) => x.close === "fundamental")) return "Different profile than this role needs";
+  if (r.core_is_new_work && required.some((x) => x.close === "fundamental" || x.close === "background")) return "Different profile than this role needs";
   // A strong match needs more than one verified strength, and no unmet background requirement.
   if (r.fits.length >= 2 && (required.length === 0 || required.every((x) => x.close === "quick"))) return "Strong match";
   return "Match with ramp areas";
@@ -166,7 +190,7 @@ export function renderRoleFit(r: RoleFit): string {
   }
   const closing =
     label === "Strong match" ? "Her profile covers the core of this role."
-    : label === "Match with ramp areas" && r.core_is_new_work ? "The center of this role is newer work for her, but every gap above is closeable within about three months, and the strengths above carry over."
+    : label === "Match with ramp areas" && r.core_is_new_work ? "The center of this role is newer work for her. The ramp areas above are what she would learn on the job, and the strengths above carry over."
     : label === "Match with ramp areas" && r.ramps.some((x) => x.close === "background") ? "The core of the role is covered by work she has done. The background requirement above is for the hiring team to weigh against that experience."
     : label === "Match with ramp areas" ? "The core of the role is covered by work she has done; the ramp areas above are what she would learn on the job."
     : "The center of this role is work her profile does not show yet. Her transferable strengths are listed above.";
