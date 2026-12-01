@@ -33,17 +33,12 @@ export async function callClaude(system: string, user: string, maxTokens = 900):
       "x-api-key": key,
       "anthropic-version": "2023-06-01",
     },
-    body: JSON.stringify({
-      model,
-      max_tokens: maxTokens,
-      temperature: 0, // same question, same answer
-      system,
-      messages: [{ role: "user", content: user }],
-    }),
+    body: JSON.stringify(requestBody(model, system, user, maxTokens)),
   });
 
   if (!res.ok) {
     const body = await res.text();
+    console.error(`[llm] ${model} -> ${res.status}: ${body.slice(0, 300)}`);
     throw new Error(`Anthropic API ${res.status}: ${body.slice(0, 300)}`);
   }
 
@@ -54,6 +49,33 @@ export async function callClaude(system: string, user: string, maxTokens = 900):
     .join("\n")
     .trim();
 
-  if (!text) throw new Error("Empty LLM response");
+  if (!text) {
+    console.error(`[llm] ${model} returned no text (stop_reason: ${data?.stop_reason})`);
+    throw new Error("Empty LLM response");
+  }
   return text;
+}
+
+/** Older models (Claude 3 and 4.x) take temperature and spend max_tokens on text only. */
+function isLegacy(model: string): boolean {
+  return /^claude-(3|haiku-4|sonnet-4|opus-4)/.test(model);
+}
+
+/**
+ * Newer models (Opus 5.x, Sonnet 5.x, Haiku 5.x and later) always think, count
+ * thinking inside max_tokens, and do not take sampling parameters. Give them
+ * room to think and keep effort low so a public request stays fast.
+ */
+function requestBody(model: string, system: string, user: string, maxTokens: number) {
+  const messages = [{ role: "user", content: user }];
+  if (isLegacy(model)) {
+    return { model, max_tokens: maxTokens, temperature: 0, system, messages };
+  }
+  return {
+    model,
+    max_tokens: Math.max(maxTokens * 4, 8000),
+    output_config: { effort: process.env.ANTHROPIC_EFFORT || "low" },
+    system,
+    messages,
+  };
 }

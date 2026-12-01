@@ -42,7 +42,10 @@ export async function checkRoleFitSmart(args: { jd_text: string; company?: strin
       1600
     );
     const parsed = parseRoleFit(raw, profile, args.jd_text);
-    if (!parsed) return checkRoleFit(args);
+    if (!parsed) {
+      console.error(`[role_fit] could not parse model output: ${raw.slice(0, 300)}`);
+      return checkRoleFit(args);
+    }
     return {
       content: [
         {
@@ -53,6 +56,7 @@ export async function checkRoleFitSmart(args: { jd_text: string; company?: strin
     };
   } catch (e) {
     // Graceful: no key, or API error -> the existing heuristic still answers.
+    console.error(`[role_fit] LLM failed, using keyword fallback: ${(e as Error)?.message}`);
     return checkRoleFit(args);
   }
 }
