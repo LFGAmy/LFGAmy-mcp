@@ -59,6 +59,14 @@ export const SKILL_MD = `# Amy Mayernik, developer marketer who builds
 - Ran events for 5+ concurrent fintech clients, including Robinhood, PayPal (PYUSD) and Crypto.com.
 - Tier 1 conference sponsorships, owned customer events and conferences, engineering leader dinners and roundtables, and success metrics and ROI reporting.
 - Tools: HubSpot, Salesforce, Marketo, Notion, Figma, Google Workspace, Claude Code, AI agents, and budget and attribution models in Excel and Google Sheets.
+- Work in SQL and Postgres every week: I write and review Dott's Postgres migrations on Supabase, including triggers, generated columns, views and row-level security.
+- Ship Dott with a protected main branch, pull requests only, a required CI check (TypeScript and a Vitest test suite), and a staging database that every migration hits before production.
+- Built agent memory in production: Ask Dott extracts memories, and Dott matches every person across every event by normalized email.
+- Run three MCP servers: a public one for Dott's event directory, an authenticated read-only one so a team's own agents can read their portfolio, and mcp.lfgamy.com.
+- Maintain my own open source projects in public: Byline (MIT license, github.com/LFGAmy/byline) and the Cute & Coded site repo.
+- Managed community operations for a 114,000-member developer Discord through a launch, and ran the builder Telegram groups for every Vault city and the x402 hackathon myself.
+- At zkSync, worked alongside the developer advocates and the zkStars ambassadors while the community grew from about 15K to 150K+ members.
+- Run Dott's local Supabase stack in Docker. I have not used Kubernetes hands-on yet.
 
 ## What I build
 
