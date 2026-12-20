@@ -107,7 +107,7 @@ async function main() {
   await server.connect(transport);
   console.error("Amy Mayernik MCP server running on stdio.");
   console.error("Tools available: get_capability, get_case_study, check_role_fit, search_artifacts");
-  console.error("Resources: skill://amy-mayernik, case-study://the-vault, case-study://field-marketing-system, philosophy://behind-the-scenes");
+  console.error("Resources: skill://amy-mayernik, case-study://the-vault, case-study://field-marketing-system, case-study://field-notes, philosophy://behind-the-scenes");
 }
 
 main().catch((error) => {

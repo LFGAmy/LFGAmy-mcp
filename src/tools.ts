@@ -7,6 +7,7 @@ import {
   ALL_CONTENT,
   CAPABILITY_TABLE,
   CASE_STUDY_SYSTEM,
+  CASE_STUDY_PROGRAMS,
   CASE_STUDY_VAULT,
   lookupCapability,
 } from "./content.js";
@@ -68,7 +69,7 @@ export function getCapability(args: { capability: string }): ToolResult {
 export function getCaseStudy(args: { case_study: string }): ToolResult {
   if (!args.case_study) {
     return {
-      content: [{ type: "text", text: "Error: missing 'case_study' argument. Available: 'the-vault', 'field-marketing-system'." }],
+      content: [{ type: "text", text: "Error: missing 'case_study' argument. Available: 'the-vault', 'field-marketing-system', 'field-notes'." }],
       isError: true,
     };
   }
@@ -84,12 +85,18 @@ export function getCaseStudy(args: { case_study: string }): ToolResult {
     case "field-marketing":
       content = CASE_STUDY_SYSTEM;
       break;
+    case "field-notes":
+    case "programs":
+    case "results":
+    case "event-programs":
+      content = CASE_STUDY_PROGRAMS;
+      break;
     default:
       return {
         content: [
           {
             type: "text",
-            text: `No case study named "${args.case_study}". Available: 'the-vault' (Eigen Labs hacker house series), 'field-marketing-system' (operating function under the events).`,
+            text: `No case study named "${args.case_study}". Available: 'the-vault' (Eigen Labs hacker house series), 'field-marketing-system' (operating function under the events), 'field-notes' (every program, results from her retros, photos and films).`,
           },
         ],
         isError: true,
@@ -307,13 +314,13 @@ export const TOOL_DEFINITIONS = [
   {
     name: "get_case_study",
     description:
-      "Return the full content of a named case study. Available: 'the-vault' (Eigen Labs hacker house series), 'field-marketing-system' (the operating function under the events).",
+      "Return the full content of a named case study. Available: 'the-vault' (Eigen Labs hacker house series), 'field-marketing-system' (the operating function under the events), 'field-notes' (every program she has run, with results from her own retros, photos and recap films).",
     inputSchema: {
       type: "object" as const,
       properties: {
         case_study: {
           type: "string",
-          enum: ["the-vault", "field-marketing-system"],
+          enum: ["the-vault", "field-marketing-system", "field-notes"],
           description: "Slug of the case study to return",
         },
       },
@@ -365,6 +372,7 @@ export const RESOURCE_DEFINITIONS = [
   { uri: "skill://amy-mayernik", name: "Structured profile (SKILL.md)", description: "Anthropic open SKILL.md format. Full structured profile.", mimeType: "text/markdown" },
   { uri: "case-study://the-vault", name: "Case Study, The Vault Hacker House Series", description: "Eigen Labs' 2025 multi-city hand-curated developer experience.", mimeType: "text/markdown" },
   { uri: "case-study://field-marketing-system", name: "Case Study, The Field Marketing & Events System", description: "The operating function under the events.", mimeType: "text/markdown" },
+  { uri: "case-study://field-notes", name: "Field Notes, Programs and Results", description: "Every program Amy has run, with results from her own event retros, photos and recap films.", mimeType: "text/markdown" },
   { uri: "philosophy://behind-the-scenes", name: "Behind the Scenes, how Amy works", description: "Philosophy and operating approach.", mimeType: "text/markdown" },
 ];
 
@@ -411,7 +419,7 @@ export function getPrompt(name: string, args: Record<string, string>): { descrip
           role: "user",
           content: {
             type: "text",
-            text: `Amy Mayernik is interviewing at ${args.company} for the role of ${args.role}.\n\nUsing her profile (skill://amy-mayernik) and her case studies (case-study://the-vault, case-study://field-marketing-system), generate 5 thoughtful interview questions she should ask. The questions should:\n1. Reveal genuine curiosity about ${args.company}'s field marketing maturity\n2. Surface information she'd actually need to do the job well\n3. Demonstrate her depth without being performative\n4. Open up conversation about the first 90 days\n5. Probe for cultural / team-fit signals`,
+            text: `Amy Mayernik is interviewing at ${args.company} for the role of ${args.role}.\n\nUsing her profile (skill://amy-mayernik) and her case studies (case-study://the-vault, case-study://field-marketing-system, case-study://field-notes), generate 5 thoughtful interview questions she should ask. The questions should:\n1. Reveal genuine curiosity about ${args.company}'s field marketing maturity\n2. Surface information she'd actually need to do the job well\n3. Demonstrate her depth without being performative\n4. Open up conversation about the first 90 days\n5. Probe for cultural / team-fit signals`,
           },
         },
       ],

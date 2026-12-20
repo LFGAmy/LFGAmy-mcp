@@ -26,7 +26,7 @@ export const SKILL_MD = `# Amy Mayernik, developer marketer who builds
 
 **In-house:** Dott (founder, current). Eigen Labs (Head of Field Marketing and Events, through July 2026). zkSync / Matter Labs (global field marketing and GTM programs, built the function from zero, 20+ annual events across NA, Europe, and Asia). Coinbase Cloud (global field marketing, developer ecosystem). Switch (a full-service creative agency and production house, where I led B2B and B2C campaigns).
 
-**Agency-side:** Jack Morton Worldwide (Director of Experiential Marketing, led the Facebook Oculus VR Tour and the Facebook Community Boost Tour, 180-person field team). Serotonin (Events Director: Robinhood, PayPal PYUSD developer activations, Crypto.com). And others.
+**Agency-side:** Jack Morton Worldwide (Director of Experiential Marketing, led the Facebook Oculus VR Tour with a 180-person field team). On-Board Entertainment (the Facebook Community Boost Tour). Serotonin (Events Director: Robinhood, PayPal PYUSD developer activations, Crypto.com). And others.
 
 **Consumer tours and product launches:** The Facebook 35-city VR tour (directed a 180+ person field team). The North Face 20+ city tour. Mountain Dew Kickstart, a four-year, 50-state program. Programs for Nintendo and Oracle. The White Claw West Coast launch. New-product launches for 805 Beer (Firestone Walker) and Reign Total Body Fuel.
 
@@ -440,9 +440,60 @@ export function lookupCapability(query: string) {
   return null;
 }
 
+export const CASE_STUDY_PROGRAMS = `# Field notes: programs, results, photos and films
+
+**Every program Amy has run, what she owned, and what happened. Numbers come from her own event retros. Photos and recap films are at https://lfgamy.com/field-marketing/.**
+
+## Eigen Labs (Head of Field Marketing and Events, Dec 2024 to Jul 2026, first events and community hire)
+
+- The Vault hacker houses in Denver, Berlin and Buenos Aires: 3,500 applications, 120 builders, 90 projects shipped. At least 5 projects per city went on to grants or partner introductions.
+- x402 virtual hackathon (Dec 8, 2025 to Jan 5, 2026): 1,000 participants and 350 submissions.
+- Builder breakfasts in 9 cities: Denver, SF, New York, Cannes, Mumbai, Dubai, Seoul, Singapore and Buenos Aires.
+- ETHDubai 2025, from her retro: 40+ customer meetings, 14 DQLs, 15+ leads captured and 40+ ecosystem partners engaged, with a builder breakfast early in the week and 1:1 builder meetings booked through Calendly.
+- Trustless Agent Day at Devconnect Buenos Aires: up to 1,500 people in person and about 500 on the livestream, on $25K.
+- Manifest 2026: 11 podcast episodes filmed against a goal of 6.
+- EigenCloud sponsorship at Digital Asset Summit London 2025, and The Student Builder's Race at EthCC Cannes 2025 with Dev3pack and Base.
+- Recap films: a Vault builder's story (Buenos Aires), Builders Breakfast Buenos Aires, EigenCloud at Digital Asset Summit London.
+
+## Serotonin (Events Director, contract, Jan to Oct 2025)
+
+- Crypto.com Visa Signature card at UFC International Fight Week, Las Vegas: a branded walk-through at Caesars Forum, challenges, merch, card displays, Strip billboards and a VIP reception at Omnia. About $1M budget.
+- Robinhood at Bitcoin 2025, The Venetian: booth, lounge and swag.
+
+## LFG Events (her company)
+
+- Mondo Club at Token2049 Singapore 2024, and ETHDenver 2025 programs.
+
+## zkSync / Matter Labs (Global Head of Field Marketing and GTM Programs, Jul 2022 to Jun 2024)
+
+- Built the global developer community and events function from zero: 20+ events a year on a budget of about $10M across North America, Europe and Asia.
+- A Sweet Treat with zkSync at SmartCon NYC, September 2022: the hosted event where zkSync launched Zeek, its mascot. 1,455 registrations against a goal of 300.
+- Mainnet and SmartCon NYC 2022: two side events with 2,128 registered and 1,357 attended, 17 meetings and 15 media inquiries, planned in one month.
+- ETHDenver 2023: 145 leadership and BD meetings, and 7.3K zkSync Era mainnet transactions from the BUIDLBux food truck experience.
+- Lisbon Blockchain Week 2022: a developer hangout with 352 registered for 200 spots.
+- zkUnconference 2023 inside the Eiffel Tower, zkBazaar with Clave at Devconnect Istanbul 2023, the ZK Proof Aquarium at ETHDenver 2024 (with Bankless), SEABW Bangkok 2024, Pragma Sydney 2024, and ZK Fest at Token2049 Dubai 2024.
+- Zeek in real life: Zeek hats and plush for the community at booths and side events, from Bangkok to Sydney.
+- ZK, explained like you're 5 (eli5.zksync.io): she led the book project and the creative.
+
+## Coinbase Cloud (Global Field Marketing Manager, Developer Ecosystem, Jan to Jul 2022)
+
+- Paris Blockchain Week 2022, owned end to end: a kickoff party with Kaskade for 3,000+ guests, a pop-up for co-working and workshops with 2,000 guests, a 50-person executive dinner, about $1M across the activations and sponsorship.
+
+## Earlier career
+
+- Facebook 35-city VR tour (Jack Morton, Director of Experiential Marketing): 35 stops in 14 field markets, a 180+ person field team, about $25M.
+- Firestone Walker, Regional Marketing Director, Southwest: 805 launch across Arizona, Nevada, New Mexico and Texas, with an 8-page recap filled in within 24 hours of each event.
+- Switch, Senior Field Marketing Manager: ran field marketing and the creator program for Reign Total Body Fuel (about 500 creators across 20 markets), then field marketing for 5-hour Energy.
+
+## What this shows
+
+Amy runs events as field marketing: she sets goals before the event, measures meetings, leads and registrations against them, and writes a retro after. The films and photos show the events were real and full.
+`;
+
 export const ALL_CONTENT: Record<string, string> = {
   "skill://amy-mayernik": SKILL_MD,
   "case-study://the-vault": CASE_STUDY_VAULT,
   "case-study://field-marketing-system": CASE_STUDY_SYSTEM,
+  "case-study://field-notes": CASE_STUDY_PROGRAMS,
   "philosophy://behind-the-scenes": BEHIND_THE_SCENES,
 };

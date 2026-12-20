@@ -12,3 +12,6 @@ dist/
 .DS_Store
 
 *.bak
+
+# local backups
+*.bak-2026-12-19
