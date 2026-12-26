@@ -15,7 +15,7 @@ export const SKILL_MD = `# Amy Mayernik, developer marketer who builds
 - **Developer community:** owning a builder audience end to end, programs, channels, content, and adoption, as a peer in the room with builders.
 - **Events programs:** hacker houses, hackathons, builder sessions, conferences, and executive programs, run globally.
 - **Developer marketing:** reach and adoption for a developer or AI audience, plus technical content.
-- **Creator and influencer programs:** consumer creator programs for Reign Total Body Fuel (about 500 creators across 20 markets, plus about 10 major athletes and influencers for brand ads) and Nintendo; recruiting and activating creators so a product becomes proof other people talk about.
+- **Creator and influencer programs:** consumer creator programs for Reign Total Body Fuel (about 500 creators across 20 markets, plus about 10 major athletes and influencers for brand ads), and creator outreach on a Nintendo Wii Fit tour; recruiting and activating creators so a product becomes proof other people talk about.
 - **Technical storytelling (ramp area for product marketing roles):** translating what engineering ships into developer-native narratives and launches. Product marketing is not a target lane.
 - **Agent engineering:** production agents scoped to real workflows, with evals and observability.
 - **MCP servers:** remote servers end to end. Tool, resource, and prompt design, JSON-RPC over HTTP, deployment and domain wiring.
@@ -28,7 +28,7 @@ export const SKILL_MD = `# Amy Mayernik, developer marketer who builds
 
 **Agency-side:** Jack Morton Worldwide (Director of Experiential Marketing, led the Facebook Oculus VR Tour with a 180-person field team). On-Board Entertainment (the Facebook Community Boost Tour). Serotonin (Events Director: Robinhood, PayPal PYUSD developer activations, Crypto.com). And others.
 
-**Consumer tours and product launches:** The Facebook 35-city VR tour (directed a 180+ person field team). The North Face 20+ city tour. Mountain Dew Kickstart, a four-year, 50-state program. Programs for Nintendo and Oracle. The White Claw West Coast launch. New-product launches for 805 Beer (Firestone Walker) and Reign Total Body Fuel.
+**Consumer tours and product launches:** The Facebook 35-city VR tour (directed a 180+ person field team). The North Face 20+ city tour. Mountain Dew Kickstart national mobile marketing campaigns. Programs for Nintendo and Oracle. The White Claw West Coast launch. New-product launches for 805 Beer (Firestone Walker) and Reign Total Body Fuel.
 
 **Every event format:** brand-hosted conferences and summits, conference booths, executive dinners and roundtables, an unconference, team offsites and company team-building, plus speaker prep (talk prep, media interview connections, meeting agendas).
 
@@ -49,13 +49,14 @@ export const SKILL_MD = `# Amy Mayernik, developer marketer who builds
 - Owned Coinbase's $1M Paris Blockchain Week program end to end: the sponsorship, a 3,000+ guest kickoff party, a 2,000-guest branded pop-up for co-working and workshops, and a 50-person executive dinner.
 - Created and hosted Trustless Agent Day at Devconnect Buenos Aires: 1,000 to 1,500 in person and about 500 on the livestream.
 - Led a 180+ person field team on a $25M budget for the Facebook 35-city VR Tour.
+- National mobile marketing campaigns (national tours): Facebook's 35-city VR tour, Mountain Dew and Mountain Dew Kickstart, The North Face, Nintendo Wii Fit and 3DS, Verizon Wireless, Oracle Java, Chaco, and Kashi and Burt's Bees.
 - Built and led event teams of 5 to 10 plus agencies and vendors.
 - Set the global event strategy and budget at Eigen Labs, with one intake for every event request, required retros, and cost and results reported to leadership.
 - Ran developer ecosystem events and conference programs with Product, DevRel and Sales, including guest targeting and post-event follow-up.
 - Reported event-sourced pipeline in Salesforce and partnered with sales on post-event follow-up.
 - Own Dott end to end as founder: user conversations, specs, the build, billing and plans, docs, and the Zoom App Marketplace listing and launch.
 - Write a spec and a prompt for every build, and review Claude Code's plan and build report before anything ships.
-- Early-stage startup experience: first events hire at Eigen Labs, built zkSync's events function from zero, and founded Dott.
+- Early-stage startup experience: first events hire at zkSync, where I built the events function from zero, and founder of Dott.
 - Ran events for 5+ concurrent fintech clients, including Robinhood, PayPal (PYUSD) and Crypto.com.
 - Tier 1 conference sponsorships, owned customer events and conferences, engineering leader dinners and roundtables, and success metrics and ROI reporting.
 - Tools: HubSpot, Salesforce, Marketo, Notion, Figma, Google Workspace, Claude Code, AI agents, and budget and attribution models in Excel and Google Sheets.
@@ -89,6 +90,8 @@ Automation is cheap now. The scarce work is judgment: investigate first, underst
 Profound: Agent Engineering and Marketing Engineering. I built the agents for the certifications. Anthropic Academy: Building Agents, Subagents, AI Fluency, and Model Capabilities. The credentials came with shipped work.
 
 ## If you are hiring
+
+I am available now for full-time, contract, and freelance work.
 
 **The lanes that fit, in order: (1) community and developer community, (2) events programs and Head of Events, (3) developer marketing, (4) creator programs. Product marketing and technical product marketing are a ramp area, not a target. The AI systems work is how I run all four.** I am a strong fit when you need someone who owns a builder audience end to end, community, events, creators, and adoption, and who also ships the agents, MCP tools, and evals underneath the work. The breadth (teaching, marketing, events, a non-traditional path) is proof of range around that spike, not the headline.
 
@@ -258,13 +261,13 @@ export const CAPABILITY_TABLE: Record<string, { years: string; companies: string
   "events": {
     years: "career-long, across consumer brands, enterprise, and developer audiences",
     companies: ["Jack Morton Worldwide (Facebook)", "Switch", "Firestone Walker", "Coinbase Cloud", "zkSync / Matter Labs", "Serotonin (Robinhood, PayPal, Crypto.com)", "Eigen Labs", "Dott (founder)"],
-    examples: ["Facebook 35-city VR tour, directing a 180+ person field team", "The North Face 20+ city tour and Mountain Dew Kickstart, a four-year, 50-state program", "Brand programs for Nintendo and Oracle", "Sports and entertainment: NBC Sports, the Arizona Coyotes (NHL), Disney", "Product launches: White Claw West Coast, 805 Beer (Firestone Walker), Reign Total Body Fuel", "Brand-hosted conferences and summits, conference booths, executive dinners and roundtables, an unconference, team offsites", "Developer events: The Vault hacker houses (Denver, Berlin, Buenos Aires), Trustless Agent Day at Devconnect Buenos Aires (1,000 to 1,500 attendees), zkBazaar at Devconnect Istanbul, the x402 Hackathon"],
+    examples: ["Facebook 35-city VR tour, directing a 180+ person field team", "The North Face 20+ city tour and Mountain Dew Kickstart national mobile marketing campaigns", "Brand programs for Nintendo and Oracle", "Sports and entertainment: NBC Sports, the Arizona Coyotes (NHL), Disney", "Product launches: White Claw West Coast, 805 Beer (Firestone Walker), Reign Total Body Fuel", "Brand-hosted conferences and summits, conference booths, executive dinners and roundtables, an unconference, team offsites", "Developer events: The Vault hacker houses (Denver, Berlin, Buenos Aires), Trustless Agent Day at Devconnect Buenos Aires (1,000 to 1,500 attendees), zkBazaar at Devconnect Istanbul, the x402 Hackathon"],
     depth: "Has run every event format, from national consumer tours and product launches to executive dinners and developer hacker houses. The developer and crypto work is the most recent chapter, not the whole story. What carries across all of it: designing the format for the audience, leading big field teams, and proving what each event produced.",
   },
   "experiential marketing": {
     years: "career-long",
     companies: ["Jack Morton Worldwide", "Switch", "Firestone Walker"],
-    examples: ["Facebook 35-city VR tour and the Facebook Community Boost Tour at Jack Morton", "The North Face 20+ city tour", "Mountain Dew Kickstart, four years across 50 states", "Brand programs for Oracle, Nintendo, Disney, NBC Sports, PepsiCo, and the Arizona Coyotes (NHL)"],
+    examples: ["Facebook 35-city VR tour at Jack Morton", "Facebook Community Boost at On-Board Entertainment", "The North Face 20+ city tour", "Mountain Dew Kickstart national mobile marketing campaigns", "Brand programs for Oracle, Nintendo, Disney, NBC Sports, PepsiCo, and the Arizona Coyotes (NHL)"],
     depth: "Agency and in-house experiential: touring programs, brand activations, and large field teams, built for consumer audiences long before the developer work.",
   },
   "product launches": {
@@ -280,15 +283,15 @@ export const CAPABILITY_TABLE: Record<string, { years: string; companies: string
     depth: "Has turned hard technical subjects, like zero-knowledge proofs, into books, activations, and lessons a beginner can follow. Writes and teaches in plain language, turning technical subjects into content a beginner can use, with an accuracy check on every piece. A published body of educational and data-driven content, not a dedicated employer-brand or recruiting-content portfolio.",
   },
   "hacker houses": {
-    years: "5+ years",
-    companies: ["Eigen Labs", "Coinbase Cloud", "Serotonin clients"],
-    examples: ["The Vault series (Denver/Berlin/Buenos Aires) at Eigen Labs", "Coinbase Cloud builder houses", "PayPal PYUSD developer hacker events at Serotonin"],
+    years: "since 2022, across hacker houses, hackathons and similar builder events",
+    companies: ["Eigen Labs", "zkSync / Matter Labs", "LFG Events", "Serotonin clients", "Coinbase Cloud"],
+    examples: ["The Vault series (Denver/Berlin/Buenos Aires) at Eigen Labs", "Hacker houses at zkSync, starting in 2022", "The TAC hacker house at ETHDenver 2025", "PayPal PYUSD developer hacker events at Serotonin", "Similar builder events: Coinbase's 2,000-guest co-working and workshop pop-up in Paris, developer hackathons at Coinbase Cloud, and zkSync's zkUnconference"],
     depth: "Defined the format end-to-end at Eigen Labs. Curated builders, designed multi-day arcs, managed venues across 3 cities, integrated partners without diluting technical bar. The Vault case study walks through this in detail.",
   },
   "abm event strategy": {
     years: "10+ years",
     companies: ["Coinbase Cloud", "Eigen Labs", "Switch", "Serotonin clients"],
-    examples: ["Multi-touch event sequencing tied to named accounts", "Executive dinner formats for senior buyers", "Targeted re:Invent dinner formats (no booth)"],
+    examples: ["Multi-touch event sequencing tied to named accounts", "Executive dinner formats for senior buyers", "A 50-person executive dinner at Paris Blockchain Week for Coinbase, with the guest list built with Sales and Product"],
     depth: "ABM is at the core of every program. Target account selection drives invite lists, partner co-host conversations, and post-event follow-up sequencing. Pipeline attribution methodology lives in Dott.",
   },
   "executive program design": {
@@ -305,7 +308,7 @@ export const CAPABILITY_TABLE: Record<string, { years: string; companies: string
   },
   "vendor management": {
     years: "years across agency and in-house",
-    companies: ["Eigen Labs", "Coinbase Cloud", "Jack Morton Worldwide (Facebook Oculus VR Tour, Community Boost Tour)", "PepsiCo Mountain Dew (4-year 50-state launch)"],
+    companies: ["Eigen Labs", "Coinbase Cloud", "Jack Morton Worldwide (Facebook Oculus VR Tour)", "On-Board Entertainment (Facebook Community Boost)", "PepsiCo Mountain Dew (national mobile marketing campaigns)"],
     examples: ["180-person field team at Jack Morton", "Multi-vendor coordination across 3 hacker villages for The Vault", "Global vendor sourcing for Coinbase Cloud events"],
     depth: "Years of experience managing vendor networks at scale. Particularly strong at swag design (partner-co-branded for flagships), venue sourcing (workshop spaces over hotels), and budget-conscious negotiation that preserves quality.",
   },
@@ -391,6 +394,7 @@ const CAPABILITY_ALIASES: [string, string][] = [
   ["brand activation", "experiential marketing"],
   ["activation", "experiential marketing"],
   ["consumer", "experiential marketing"],
+  ["mobile marketing", "experiential marketing"],
   ["tour", "experiential marketing"],
   ["launch", "product launches"],
   ["conference", "events"],
@@ -444,7 +448,7 @@ export const CASE_STUDY_PROGRAMS = `# Field notes: programs, results, photos and
 
 **Every program Amy has run, what she owned, and what happened. Numbers come from her own event retros. Photos and recap films are at https://lfgamy.com/field-marketing/.**
 
-## Eigen Labs (Head of Field Marketing and Events, Dec 2024 to Jul 2026, first events and community hire)
+## Eigen Labs (Head of Field Marketing and Events, Dec 2024 to Jul 2026)
 
 - The Vault hacker houses in Denver, Berlin and Buenos Aires: 3,500 applications, 120 builders, 90 projects shipped. At least 5 projects per city went on to grants or partner introductions.
 - x402 virtual hackathon (Dec 8, 2025 to Jan 5, 2026): 1,000 participants and 350 submissions.
@@ -464,7 +468,7 @@ export const CASE_STUDY_PROGRAMS = `# Field notes: programs, results, photos and
 
 - Mondo Club at Token2049 Singapore 2024, and ETHDenver 2025 programs.
 
-## zkSync / Matter Labs (Global Head of Field Marketing and GTM Programs, Jul 2022 to Jun 2024)
+## zkSync / Matter Labs (Global Head of Field Marketing and GTM Programs, Jul 2022 to Jun 2024, first events hire)
 
 - Built the global developer community and events function from zero: 20+ events a year on a budget of about $10M across North America, Europe and Asia.
 - A Sweet Treat with zkSync at SmartCon NYC, September 2022: the hosted event where zkSync launched Zeek, its mascot. 1,455 registrations against a goal of 300.
