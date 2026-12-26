@@ -64,6 +64,8 @@ export const SKILL_MD = `# Amy Mayernik, developer marketer who builds
 - Ship Dott with a protected main branch, pull requests only, a required CI check (TypeScript and a Vitest test suite), and a staging database that every migration hits before production.
 - Built agent memory in production: Ask Dott extracts memories, and Dott matches every person across every event by normalized email.
 - Run three MCP servers: a public one for Dott's event directory, an authenticated read-only one so a team's own agents can read their portfolio, and mcp.lfgamy.com.
+- Recorded demos you can watch at https://lfgamy.com/devrel: Scoopday first version (built on Pinecone and Claude), Approve to act (built on Volcano), Byline and Dott, plus a one-minute lesson on camera about why AI makes things up.
+- Create demos, tutorials and short videos: step-by-step guides on how to make an AI agent ask before it acts and how to set up Byline without a terminal, first-time-user notes on Volcano, and five written AI lessons for beginners. All linked at https://lfgamy.com/devrel.
 - Maintain my own open source projects in public: Byline (MIT license, github.com/LFGAmy/byline) and the Cute & Coded site repo.
 - TypeSafe AI, Community Consultant (contract), Oct to Nov 2026: ran community operations for a 114,000-member developer community on Discord through a product launch, including support standards, moderation and safety, the moderator team, member recognition, and the feedback path from members to the product team.
 - Local community partnerships: for Reign Total Body Fuel in Phoenix, built partnerships with fire and police stations, gyms, trainers, races and college groups. For 805 Beer, ran one major event a quarter in each of four states (Arizona, Nevada, New Mexico and Texas) with regional sales teams, plus local sponsorships.
@@ -102,6 +104,10 @@ I am available now for full-time, contract, and freelance work. Based in Las Veg
 
 - Email: collab@lfgamy.com
 - Portfolio: https://lfgamy.com
+- Demos and guides: https://lfgamy.com/devrel
+- How I run a community: https://lfgamy.com/community
+- Resumes: https://lfgamy.com/resume/Amy_Mayernik_Resume_Community.pdf (community and developer relations) and https://lfgamy.com/resume/Amy_Mayernik_Resume_Events.pdf (events and field marketing)
+- Book a call: https://calendly.com/lfgamy/30min
 - LinkedIn: https://www.linkedin.com/in/amymayernik
 - GitHub: https://github.com/LFGAmy
 
@@ -270,7 +276,7 @@ export const CAPABILITY_TABLE: Record<string, { years: string; companies: string
   "community management": {
     years: "since zkSync (2022)",
     companies: ["TypeSafe AI", "Eigen Labs", "zkSync / Matter Labs"],
-    examples: ["Community operations for a 114,000-member developer Discord at TypeSafe AI through a product launch: support standards, moderation and safety, the moderator team, member recognition", "Telegram groups for every Vault city's builders and the x402 hackathon", "Worked alongside the zkStars developer advocates at zkSync while the community grew from about 15K to 150K+ members"],
+    examples: ["Community operations for a 114,000-member developer Discord at TypeSafe AI through a product launch: support standards, moderation and safety, the moderator team, member recognition", "Wrote the moderation playbook, community playbook, support guide and first State of the Community report at TypeSafe AI", "Turned member bug reports into tickets for product and support, which led to fixes", "Telegram groups for every Vault city's builders and the x402 hackathon", "Worked alongside the zkStars developer advocates at zkSync while the community grew from about 15K to 150K+ members"],
     depth: "Runs communities hands-on: answers people, sets the support and conduct standards, and takes what members say back to product.",
   },
   "local community partnerships": {
@@ -473,6 +479,9 @@ export const CASE_STUDY_PROGRAMS = `# Field notes: programs, results, photos and
 ## TypeSafe AI (Community Consultant, contract, Oct to Nov 2026)
 
 - Ran community operations for a 114,000-member developer community on Discord through a product launch, including support standards, moderation and safety, the moderator team, member recognition, and the feedback path from members to the product team.
+- Wrote the moderation playbook, the community playbook, the support guide and the first State of the Community report, and grew the moderator team.
+- Turned bug reports and requests from members into tickets for product and support, which led to fixes.
+- Launched a recognition role for members who help others most and a weekly round-up of what members built, ran AMAs around releases, and set up opt-in roles for news.
 
 ## Eigen Labs (Head of Field Marketing and Events, Dec 2024 to Jul 2026)
 
