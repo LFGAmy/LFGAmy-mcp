@@ -24,7 +24,7 @@ export const SKILL_MD = `# Amy Mayernik, developer marketer who builds
 
 ## Proof of range: where I have shipped
 
-**In-house:** Dott (founder, current). Eigen Labs (Head of Field Marketing and Events, through July 2026). zkSync / Matter Labs (global field marketing and GTM programs, built the function from zero, 20+ annual events across NA, Europe, and Asia). Coinbase Cloud (global field marketing, developer ecosystem). Switch (a full-service creative agency and production house, where I led B2B and B2C campaigns).
+**In-house:** Dott (founder, current). TypeSafe AI (Community Consultant, contract, Oct to Nov 2026). Eigen Labs (Head of Field Marketing and Events, through July 2026). zkSync / Matter Labs (global field marketing and GTM programs, built the function from zero, 20+ annual events across NA, Europe, and Asia). Coinbase Cloud (global field marketing, developer ecosystem). Switch (a full-service creative agency and production house, where I led B2B and B2C campaigns).
 
 **Agency-side:** Jack Morton Worldwide (Director of Experiential Marketing, led the Facebook Oculus VR Tour with a 180-person field team). On-Board Entertainment (the Facebook Community Boost Tour). Serotonin (Events Director: Robinhood, PayPal PYUSD developer activations, Crypto.com). And others.
 
@@ -65,7 +65,10 @@ export const SKILL_MD = `# Amy Mayernik, developer marketer who builds
 - Built agent memory in production: Ask Dott extracts memories, and Dott matches every person across every event by normalized email.
 - Run three MCP servers: a public one for Dott's event directory, an authenticated read-only one so a team's own agents can read their portfolio, and mcp.lfgamy.com.
 - Maintain my own open source projects in public: Byline (MIT license, github.com/LFGAmy/byline) and the Cute & Coded site repo.
-- Managed community operations for a 114,000-member developer Discord through a launch, and ran the builder Telegram groups for every Vault city and the x402 hackathon myself.
+- TypeSafe AI, Community Consultant (contract), Oct to Nov 2026: ran community operations for a 114,000-member developer community on Discord through a product launch, including support standards, moderation and safety, the moderator team, member recognition, and the feedback path from members to the product team.
+- Local community partnerships: for Reign Total Body Fuel in Phoenix, built partnerships with fire and police stations, gyms, trainers, races and college groups. For 805 Beer, ran one major event a quarter in each of four states (Arizona, Nevada, New Mexico and Texas) with regional sales teams, plus local sponsorships.
+- Based in Las Vegas, NV. Open to remote, hybrid and onsite work, and open to moving for the right role.
+- Ran the builder Telegram groups for every Vault city and the x402 hackathon myself.
 - At zkSync, worked alongside the developer advocates and the zkStars ambassadors while the community grew from about 15K to 150K+ members.
 - Run Dott's local Supabase stack in Docker. I have not used Kubernetes hands-on yet.
 
@@ -91,7 +94,7 @@ Profound: Agent Engineering and Marketing Engineering. I built the agents for th
 
 ## If you are hiring
 
-I am available now for full-time, contract, and freelance work.
+I am available now for full-time, contract, and freelance work. Based in Las Vegas, NV. Open to remote, hybrid and onsite work, and open to moving for the right role.
 
 **The lanes that fit, in order: (1) community and developer community, (2) events programs and Head of Events, (3) developer marketing, (4) creator programs. Product marketing and technical product marketing are a ramp area, not a target. The AI systems work is how I run all four.** I am a strong fit when you need someone who owns a builder audience end to end, community, events, creators, and adoption, and who also ships the agents, MCP tools, and evals underneath the work. The breadth (teaching, marketing, events, a non-traditional path) is proof of range around that spike, not the headline.
 
@@ -264,6 +267,18 @@ export const CAPABILITY_TABLE: Record<string, { years: string; companies: string
     examples: ["Facebook 35-city VR tour, directing a 180+ person field team", "The North Face 20+ city tour and Mountain Dew Kickstart national mobile marketing campaigns", "Brand programs for Nintendo and Oracle", "Sports and entertainment: NBC Sports, the Arizona Coyotes (NHL), Disney", "Product launches: White Claw West Coast, 805 Beer (Firestone Walker), Reign Total Body Fuel", "Brand-hosted conferences and summits, conference booths, executive dinners and roundtables, an unconference, team offsites", "Developer events: The Vault hacker houses (Denver, Berlin, Buenos Aires), Trustless Agent Day at Devconnect Buenos Aires (1,000 to 1,500 attendees), zkBazaar at Devconnect Istanbul, the x402 Hackathon"],
     depth: "Has run every event format, from national consumer tours and product launches to executive dinners and developer hacker houses. The developer and crypto work is the most recent chapter, not the whole story. What carries across all of it: designing the format for the audience, leading big field teams, and proving what each event produced.",
   },
+  "community management": {
+    years: "since zkSync (2022)",
+    companies: ["TypeSafe AI", "Eigen Labs", "zkSync / Matter Labs"],
+    examples: ["Community operations for a 114,000-member developer Discord at TypeSafe AI through a product launch: support standards, moderation and safety, the moderator team, member recognition", "Telegram groups for every Vault city's builders and the x402 hackathon", "Worked alongside the zkStars developer advocates at zkSync while the community grew from about 15K to 150K+ members"],
+    depth: "Runs communities hands-on: answers people, sets the support and conduct standards, and takes what members say back to product.",
+  },
+  "local community partnerships": {
+    years: "across regional and field marketing roles",
+    companies: ["Switch (Reign Total Body Fuel)", "Firestone Walker (805 Beer)"],
+    examples: ["Phoenix partnerships with fire and police stations, gyms, trainers, races and college groups for Reign", "One major event a quarter in each of four states for 805 Beer, with regional sales teams", "Local sponsorships such as naming rights for the 805 cook-off at Rockers, Riders and Ribs in Texas"],
+    depth: "Builds local relationships in person, market by market, and keeps them going with regular events. Has not run public hearings or zoning work.",
+  },
   "experiential marketing": {
     years: "career-long",
     companies: ["Jack Morton Worldwide", "Switch", "Firestone Walker"],
@@ -339,13 +354,13 @@ export const CAPABILITY_TABLE: Record<string, { years: string; companies: string
   "marketing engineering": {
     years: "3+ years, on a deep operator foundation",
     companies: ["Dott (founder)", "Eigen Labs", "LFGAmy (own brand systems)"],
-    examples: ["A 14-agent events-operations agent system built and adopted at Eigen Labs", "A live MCP server (mcp.lfgamy.com), the one answering this query", "Dott, an AI-native Event Portfolio Intelligence System architected on a multi-layer Claude pipeline", "Version-controlled prompt and skill libraries with evals, instrumented for adoption and impact"],
+    examples: ["An AI agent system for event operations built and adopted at Eigen Labs", "A live MCP server (mcp.lfgamy.com), the one answering this query", "Dott, an AI-native Event Portfolio Intelligence System architected on a multi-layer Claude pipeline", "Version-controlled prompt and skill libraries with evals, instrumented for adoption and impact"],
     depth: "Profound-certified in Agent Engineering and Marketing Engineering, with four Anthropic Academy certifications (agent skills, subagents, AI fluency, AI capabilities & limitations). Ships production AI systems for marketing teams, agents, MCP servers, skill libraries, and coaches non-technical operators to adopt them. Builds the AI for the work because she's lived the manual version of it.",
   },
   "ai agents": {
     years: "2+ years shipping production agents",
     companies: ["Eigen Labs", "Dott (founder)"],
-    examples: ["Dott's multi-layer Claude pipeline (Plan, Forecast, Prove, Score)", "NoteCrush, part of Dott's meeting-intelligence voice agent (voice notes, meeting-recap intelligence, voice retros)", "A 14-agent events-operations system built and adopted by the team at Eigen Labs", "Agents built for the Profound Agent Engineering certification"],
+    examples: ["Dott's multi-layer Claude pipeline (Plan, Forecast, Prove, Score)", "NoteCrush, part of Dott's meeting-intelligence voice agent (voice notes, meeting-recap intelligence, voice retros)", "An AI agent system for event operations built and adopted by the team at Eigen Labs", "Agents built for the Profound Agent Engineering certification"],
     depth: "Designs agents around the connective tissue of a function, the seams where work slips, not the judgment calls. Dott runs a real multi-agent system in production: an orchestrator, intent classification, guardrails, memory, channel agents, multi-model routing, and an eval suite. Instruments adoption and impact, keeps what works, retires what doesn't. Documentation-first, so every agent has a prompt, a scope, and an owner.",
   },
   "mcp servers": {
@@ -369,8 +384,8 @@ export const CAPABILITY_TABLE: Record<string, { years: string; companies: string
   "ai marketing operations": {
     years: "2+ years building, on a 10+ year marketing-ops foundation",
     companies: ["Eigen Labs", "Dott (founder)", "LFGAmy"],
-    examples: ["A 14-agent events-operations system built and adopted by the GTM team at Eigen Labs", "Dott's multi-agent Plan/Forecast/Prove/Score pipeline in production", "A live MCP server (mcp.lfgamy.com) exposing tools and resources", "Version-controlled prompt and skill libraries with evals, instrumented for adoption"],
-    depth: "Builds AI and agent systems INTO how a marketing or GTM team works, then gets the team to adopt them. Not martech-instance admin (Marketo or HubSpot lifecycle); the build is agents, orchestration, MCP tools, and API integrations into the existing stack, with evals and reliability safeguards. The 14-agent Eigen system is the closest artifact: shared agents across the function, human-in-the-loop and override logic, measured for adoption and impact.",
+    examples: ["An AI agent system for event operations built and adopted by the GTM team at Eigen Labs", "Dott's multi-agent Plan/Forecast/Prove/Score pipeline in production", "A live MCP server (mcp.lfgamy.com) exposing tools and resources", "Version-controlled prompt and skill libraries with evals, instrumented for adoption"],
+    depth: "Builds AI and agent systems INTO how a marketing or GTM team works, then gets the team to adopt them. Not martech-instance admin (Marketo or HubSpot lifecycle); the build is agents, orchestration, MCP tools, and API integrations into the existing stack, with evals and reliability safeguards. The Eigen agent system is the closest artifact: shared agents across the function, human-in-the-loop and override logic, measured for adoption and impact.",
   },
   "ai enablement": {
     years: "current practice",
@@ -394,6 +409,13 @@ const CAPABILITY_ALIASES: [string, string][] = [
   ["brand activation", "experiential marketing"],
   ["activation", "experiential marketing"],
   ["consumer", "experiential marketing"],
+  ["community management", "community management"],
+  ["community operations", "community management"],
+  ["moderation", "community management"],
+  ["discord", "community management"],
+  ["community engagement", "local community partnerships"],
+  ["community relations", "local community partnerships"],
+  ["local community", "local community partnerships"],
   ["mobile marketing", "experiential marketing"],
   ["tour", "experiential marketing"],
   ["launch", "product launches"],
@@ -448,6 +470,10 @@ export const CASE_STUDY_PROGRAMS = `# Field notes: programs, results, photos and
 
 **Every program Amy has run, what she owned, and what happened. Numbers come from her own event retros. Photos and recap films are at https://lfgamy.com/field-marketing/.**
 
+## TypeSafe AI (Community Consultant, contract, Oct to Nov 2026)
+
+- Ran community operations for a 114,000-member developer community on Discord through a product launch, including support standards, moderation and safety, the moderator team, member recognition, and the feedback path from members to the product team.
+
 ## Eigen Labs (Head of Field Marketing and Events, Dec 2024 to Jul 2026)
 
 - The Vault hacker houses in Denver, Berlin and Buenos Aires: 3,500 applications, 120 builders, 90 projects shipped. At least 5 projects per city went on to grants or partner introductions.
@@ -488,6 +514,10 @@ export const CASE_STUDY_PROGRAMS = `# Field notes: programs, results, photos and
 - Facebook 35-city VR tour (Jack Morton, Director of Experiential Marketing): 35 stops in 14 field markets, a 180+ person field team, about $25M.
 - Firestone Walker, Regional Marketing Director, Southwest: 805 launch across Arizona, Nevada, New Mexico and Texas, with an 8-page recap filled in within 24 hours of each event.
 - Switch, Senior Field Marketing Manager: ran field marketing and the creator program for Reign Total Body Fuel (about 500 creators across 20 markets), then field marketing for 5-hour Energy.
+
+## Local community work
+
+- For Reign Total Body Fuel in Phoenix, built partnerships with fire and police stations, gyms, trainers, races and college groups. For 805 Beer, ran one major event a quarter in each of four states (Arizona, Nevada, New Mexico and Texas) with regional sales teams, plus local sponsorships.
 
 ## What this shows
 
