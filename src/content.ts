@@ -90,7 +90,7 @@ Automation is cheap now. The scarce work is judgment: investigate first, underst
 
 ## Certified, and I built the work behind it
 
-Profound: Agent Engineering and Marketing Engineering. I built the agents for the certifications. Anthropic Academy: Building Agents, Subagents, AI Fluency, and Model Capabilities. The credentials came with shipped work.
+Profound: Agent Engineering and Marketing Engineering. I built the agents for the certifications. Anthropic Academy: Agent Skills, Subagents, AI Fluency, and AI Capabilities and Limitations. The credentials came with shipped work.
 
 ## If you are hiring
 
