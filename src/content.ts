@@ -24,7 +24,7 @@ export const SKILL_MD = `# Amy Mayernik, developer marketer who builds
 
 ## Proof of range: where I have shipped
 
-**In-house:** Dott (founder, current). TypeSafe AI (Community Consultant, contract, Oct to Nov 2026). Eigen Labs (Head of Field Marketing and Events, through July 2026). zkSync / Matter Labs (global field marketing and GTM programs, built the function from zero, 20+ annual events across NA, Europe, and Asia). Coinbase Cloud (global field marketing, developer ecosystem). Switch (a full-service creative agency and production house, where I led B2B and B2C campaigns).
+**In-house:** Dott (founder, current). TypeSafe AI (Community Consultant, contract, Oct to Nov 2026). Eigen Labs (Head of Field Marketing and Events, through July 2026). zkSync / Matter Labs (global field marketing and GTM programs, built the function from zero, 20+ annual events across North America, Latin America, Europe, the Middle East and Asia). Coinbase Cloud (global field marketing, developer ecosystem). Switch (a full-service creative agency and production house, where I led B2B and B2C campaigns).
 
 **Agency-side:** Jack Morton Worldwide (Director of Experiential Marketing, led the Facebook Oculus VR Tour with a 180-person field team). On-Board Entertainment (the Facebook Community Boost Tour). Serotonin (Events Director: Robinhood, PayPal PYUSD developer activations, Crypto.com). And others.
 
@@ -44,7 +44,7 @@ export const SKILL_MD = `# Amy Mayernik, developer marketer who builds
 
 ## Proof, in short lines
 
-- Built zkSync's global events function from zero: 20+ events a year across North America, Europe and Asia.
+- Built zkSync's global events function from zero: 20+ events a year across North America, Latin America, Europe, the Middle East and Asia.
 - Built event functions from zero multiple times, most recently at zkSync and Eigen Labs.
 - Owned Coinbase's $1M Paris Blockchain Week program end to end: the sponsorship, a 3,000+ guest kickoff party, a 2,000-guest branded pop-up for co-working and workshops, and a 50-person executive dinner.
 - Created and hosted Trustless Agent Day at Devconnect Buenos Aires: 1,000 to 1,500 in person and about 500 on the livestream.
@@ -506,7 +506,7 @@ export const CASE_STUDY_PROGRAMS = `# Field notes: programs, results, photos and
 
 ## zkSync / Matter Labs (Global Head of Field Marketing and GTM Programs, Jul 2022 to Jun 2024, first events hire)
 
-- Built the global developer community and events function from zero: 20+ events a year on a budget of about $10M across North America, Europe and Asia.
+- Built the global developer community and events function from zero: 20+ events a year on a budget of about $10M across North America, Latin America, Europe, the Middle East and Asia.
 - A Sweet Treat with zkSync at SmartCon NYC, September 2022: the hosted event where zkSync launched Zeek, its mascot. 1,455 registrations against a goal of 300.
 - Mainnet and SmartCon NYC 2022: two side events with 2,128 registered and 1,357 attended, 17 meetings and 15 media inquiries, planned in one month.
 - ETHDenver 2023: 145 leadership and BD meetings, and 7.3K zkSync Era mainnet transactions from the BUIDLBux food truck experience.
